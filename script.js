@@ -1,7 +1,7 @@
 
 let todoList= [
     {
-        item: 'Buy Milk',
+        item: 'Practice coding',
         dueDate :'4/10/2023',
     },
     {
